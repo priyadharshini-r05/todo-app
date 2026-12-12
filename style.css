@@ -1,0 +1,13 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 500px;
+    margin: 40px auto;
+}
+li {
+    cursor: pointer;
+    padding: 8px;
+}
+.done {
+    text-decoration: line-through;
+    color: gray;
+}
